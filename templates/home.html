@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+    <head>
+        <title>FIT TRACK</title>
+        <link rel="stylesheet" href="static/style.css">
+        <link rel="stylesheet" href="static/style2.css">
+        <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+        <link rel="icon" href="{{ url_for('static', filename='images/fit_track_logo6.png') }}" type="image/png" sizes="64x64">
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    </head>
+
+    <body class="home-body">
+        <div class="container">
+            <form action="/" method="get">
+                <div>
+                    <div class="homepage-div-subject">
+                        <h1 class="text-subject">
+                            START YOUR JOURNEY TO A HEALTHIER YOU WITH <strong>FIT TRACK</strong>
+                        </h1>
+                    </div>
+                    <div class="homepage-div-text">
+                        <P class="homepage-text">At <strong>Fit Track,</strong> we give you the tools to build a stronger
+                            body and sharper mind.</P>
+                    </div>
+                    <div class="button-div">
+                        <a href="{{ url_for('plan') }}" class="boton-elegante">plan for you</a>
+                        <a href="{{ url_for('calorie') }}" class="boton-elegante">calorie</a>
+                        <a href="{{ url_for('exercise') }}" class="boton-elegante">exercise</a>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </body>
+
+</html>

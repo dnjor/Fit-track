@@ -1,0 +1,18 @@
+{
+	"folders": [
+		{
+			"name": "fit_track",
+			"path": "../fit_track"
+		},
+		{
+			"name": "programing",
+			"path": "../../../../programing"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "fit_track"
+	}
+}

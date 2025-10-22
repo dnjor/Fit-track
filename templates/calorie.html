@@ -1,0 +1,61 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    calorie
+{% endblock %}
+
+{% block main %}
+    <div class="container">
+        <form action="/calorie" method="post">
+            <h1 class="calorie-text-main">Count you calorie</h1>
+            <div class="inputs">
+                <input name="name" type="text" placeholder="name..." class="input">
+                <input name="weight" type="number" placeholder="Weight" class="input">
+                <input name="height" type="number" placeholder="height" class="input">
+                <input name="age" type="number" placeholder="Age" class="input">
+            </div>
+            <div class="div-input-select">
+                <div class="radio-inputs">
+                    <label class="radio">
+                        <input type="radio" name="gender" value="male">
+                            <span class="name">Male</span>
+                    </label>
+                    <label class="radio">
+                        <input type="radio" name="gender" value="female">
+                        <span class="name">Female</span>
+                    </label>
+                </div>
+                <select name="activity" class="select-active" required>
+                    <option disabled selected value="">Your daily activity</option>
+                    {% for label, value in act.items() %}
+                        <option value="{{ value }}">{{ label }}</option>
+                    {% endfor %}
+                </select>
+                <button type="submit" class="button-calorie">Count</button>
+            </div>
+            <div class="result-calorie">
+                {% if tdee %}
+                <div class="calorie-result-container">
+                        <h2 class="calorie-name">{{ name }}</h2>
+                        <p class="calorie-text">Your daily calorie needs is <strong>{{ tdee|round }}</strong> calories.</p>    <!-- TDEE result display -->
+                    </div>
+                {% endif %}
+                {% if error %}
+                    <div class="calorie-error-container">                            <!-- Error message display -->
+                        ⚠️ Error: {{ error }}
+                    </div>
+                {% endif %}
+                {% with messages = get_flashed_messages() %}
+                    {% if messages %}
+                        <div class="calorie-error-container">
+                            {% for message in messages %}
+                                <p>{{ message }}</p>                                <!-- Flash message display -->
+                            {% endfor %}
+                        </div>
+                {% endif %}
+                {% endwith %}
+
+            </div>
+        </form>
+    </div>
+{% endblock %}

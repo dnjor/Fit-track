@@ -1,0 +1,181 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    Exercise
+{% endblock %}
+
+{% block main %}
+    <div class="container">
+        <div class="exercise-body">
+            <div class="exercise-section">
+                <h1 class="exercise-title">Exercise Page</h1>
+                <p class="exercise-description">
+                    Don't worry, we will help you find the right exercise<br> <strong>plan at home.</strong>
+                </p>
+            </div>
+            <div class="exercise-department">
+                <div class="exercise-buttons">
+                    <button class="exercise-button" onclick="showDiv('push')">Push</button>
+                    <button class="exercise-button" onclick="showDiv('pull')">Pull</button>
+                    <button class="exercise-button" onclick="showDiv('leg')">Leg</button>
+                </div>
+
+                <div id="div-push" class="div-exercise">
+                    <div class="box div-position-left-top">
+                        <img src="static/images/exercise_images/exercise.1.png" alt="Push Exercises" class="exercise-image">
+                        <h2 class="exercise-image-title">Dumbbell Bench Press</h2>
+                        <P class="exercise-image-text">A chest-focused exercise where you lie on a flat bench and press dumbbells upward.
+                            It targets the chest, shoulders, and triceps. Great for building upper-body strength.
+                            Routine: 3 sets × 15 reps
+                        </P>
+                    </div>
+                    <div class="box div-position-right-top">
+                        <img src="static/images/exercise_images/exercise.2.png" alt="Push Exercises" class="exercise-image">
+                        <h2 class="exercise-image-title">Dumbbell Shoulder Press</h2>
+                        <P class="exercise-image-text">A seated or standing exercise where you press dumbbells overhead.
+                            It targets the shoulders (deltoids) and also works the triceps and upper chest, helping build strong, defined shoulders.
+                            Routine: 3 sets × 12 reps
+                        </P>
+                    </div>
+                    <div class="box div-position-center">
+                        <img src="static/images/exercise_images/exercise.3.png" alt="Push Exercises" class="exercise-image">
+                        <h2 class="exercise-image-title">Dumbbell Tricep Kickbacks</h2>
+                        <P class="exercise-image-text">Performed by bending forward and extending the arms behind you with dumbbells.
+                            This isolates the triceps, improving arm definition and strength.
+                            Routine: 3 sets × 12 reps
+                        </P>
+                    </div>
+                    <div class="box div-position-left-down">
+                        <img src="static/images/exercise_images/exercise.4.png" alt="Push Exercises" class="exercise-image">
+                        <h2 class="exercise-image-title">Dumbbell Lateral Raises</h2>
+                        <P class="exercise-image-text">An isolation exercise where you lift dumbbells out to the sides.
+                            It targets the lateral deltoids, helping to build broader, more defined shoulders.
+                            Routine: 3 sets × 15 reps
+                        </P>
+                    </div>
+                    <div class="box div-position-right-down">
+                        <img src="static/images/exercise_images/exercise.5.png" alt="Push Exercises" class="exercise-image">
+                        <h2 class="exercise-image-title">Dumbbell Chest Flyes</h2>
+                        <P class="exercise-image-text">Performed lying on a bench, opening and closing the arms with dumbbells.
+                            This exercise isolates the chest muscles, enhancing chest definition and strength.
+                            Routine: 3 sets × 15 reps
+                        </P>
+                    </div>
+                    <div class="box">
+                        <img src="static/images/exercise_images/exercise.6.png" alt="Push Exercises" class="exercise-image">
+                        <h2 class="exercise-image-title">Dumbbell Overhead Tricep Extension</h2>
+                        <P class="exercise-image-text">Performed by holding a dumbbell overhead and lowering it behind the head.
+                            This targets the triceps, helping to build stronger, more defined arms.
+                            Routine: 3 sets × 12 reps
+                        </P>
+                    </div>
+                </div>
+
+                <div id="div-pull" class="div-exercise">
+                    <div class="box div-position-left-top">
+                        <img src="static/images/exercise_images/exercise_back.3.png" alt="Back Exercises" class="exercise-image">
+                        <h2 class="exercise-image-title">Dumbbell Bent Over Rows</h2>
+                        <P class="exercise-image-text">A compound exercise that targets the back muscles.
+                            It involves bending at the hips and pulling dumbbells towards the torso.
+                            Routine: 3 sets × 12 reps
+                        </P>
+                    </div>
+                    <div class="box div-position-right-top">
+                        <img src="static/images/exercise_images/exercise_back.4.png" alt="Back Exercises" class="exercise-image">
+                        <h2 class="exercise-image-title">Dumbbell Deadlifts</h2>
+                        <P class="exercise-image-text">A fundamental strength exercise that targets the entire posterior chain.
+                            It involves lifting dumbbells from the ground to a standing position.
+                            Routine: 3 sets × 10 reps
+                        </P>
+                    </div>
+                    <div class="box">
+                        <img src="static/images/exercise_images/exercise_back.5.png" alt="Back Exercises" class="exercise-image">
+                        <h2 class="exercise-image-title">Dumbbell Renegade Rows</h2>
+                        <P class="exercise-image-text">A challenging exercise that combines a plank with a rowing motion.
+                            It targets the back, core, and arms.
+                            Routine: 3 sets × 10 reps per side
+                        </P>
+                    </div>
+                    <div class="box div-position-left-down">
+                        <img src="static/images/exercise_images/exercise_back.1.png" alt="Back Exercises" class="exercise-image">
+                        <h2 class="exercise-image-title"> Incline Dumbbell Curl</h2>
+                        <P class="exercise-image-text">Targets: Biceps Description: Performed on an incline bench,
+                            this curl stretches the biceps and isolates them for deeper contraction.
+                            Great for building peak and definition.
+                            Routine: 3 sets × 12–15 reps
+                        </P>
+                    </div>
+                    <div class="box">
+                        <img src="static/images/exercise_images/exercise_back.2.png" alt="Back Exercises" class="exercise-image">
+                        <h2 class="exercise-image-title">Dumbbell Concentration Curls</h2>
+                        <P class="exercise-image-text">Targets: Biceps Description: This exercise isolates the biceps
+                            by performing curls while seated, focusing on form and contraction.
+                            Ideal for enhancing bicep peak and strength.
+                            Routine: 3 sets × 12–15 reps
+                        </P>
+                    </div>
+                </div>
+                
+                <div id="div-leg" class="div-exercise">
+                    <div class="box div-position-left-top">
+                        <img src="static/images/exercise_images/exercise_leg.1.png" alt="Leg Exercises" class="exercise-image">
+                        <h2 class="exercise-image-title">Dumbbell Squats</h2>
+                        <P class="exercise-image-text">A fundamental lower-body exercise that targets the quadriceps,
+                            hamstrings, glutes, and calves. It involves holding dumbbells at your sides while performing squats.
+                            Routine: 3 sets × 15 reps
+                        </P>
+                    </div>
+                    <div class="box div-position-right-top">
+                        <img src="static/images/exercise_images/exercise_leg.2.png" alt="Leg Exercises" class="exercise-image">
+                        <h2 class="exercise-image-title">Dumbbell Lunges</h2>
+                        <P class="exercise-image-text">A dynamic exercise that targets the quadriceps, hamstrings, and glutes.
+                            It involves stepping forward into a lunge position while holding dumbbells.
+                            Routine: 3 sets × 12 reps per leg
+                        </P>
+                    </div>
+                    <div class="box">
+                        <img src="static/images/exercise_images/exercise_leg.3.png" alt="Leg Exercises" class="exercise-image">
+                        <h2 class="exercise-image-title">Dumbbell Romanian Deadlifts</h2>
+                        <P class="exercise-image-text">An effective exercise for targeting the hamstrings, glutes, and lower back.
+                            It involves hinging at the hips while holding dumbbells, focusing on a controlled movement.
+                            Routine: 3 sets × 12 reps
+                        </P>
+                    </div>
+                    <div class="box">
+                        <img src="static/images/exercise_images/exercise_leg.4.png" alt="Leg Exercises" class="exercise-image">
+                        <h2 class="exercise-image-title">Dumbbell Step-Ups</h2>
+                        <P class="exercise-image-text">A functional exercise that targets the quadriceps, hamstrings, and glutes.
+                            It involves stepping onto a raised platform while holding dumbbells.
+                            Routine: 3 sets × 12 reps per leg
+                        </P>
+                    </div>    
+                </div>
+
+            </div>
+
+
+        </div>
+    </div>
+    <script>
+        function showDiv(muscle) {
+            const divPush = document.getElementById("div-push");
+            const divPull = document.getElementById("div-pull");
+            const divLeg = document.getElementById("div-leg");
+
+            divPush.style.display = "none";
+            divPull.style.display = "none";
+            divLeg.style.display = "none";
+
+            if (muscle === "push") {
+                divPush.style.display = "block";
+            }
+            else if (muscle === "pull") {
+                divPull.style.display = "block";
+            }
+            else if (muscle === "leg") {
+                divLeg.style.display = "block";
+            }
+
+        };
+    </script>
+{% endblock %}

@@ -1,0 +1,297 @@
+.container {
+  width: 100%;
+  padding: 1rem;
+}
+
+
+
+
+
+/* home page */
+.home-body{
+  margin: 0;
+  padding: 0;
+  background-image: url("/static/images/HomePage2.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 90vh;
+}
+.icon-logo{
+    width: 40px;
+    height: 40px;
+}
+.homepage-div-subject{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 250px;
+    width: 490px;
+}
+.text-subject{
+    margin-top: 50px;
+    font-family: 'Roboto';
+    color: white;
+    text-align: center;
+    height: 40px;
+    font-size: 40px;
+}
+.homepage-div-text{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+    width: 490px;
+
+}
+.homepage-text{
+    font-family: 'Roboto';
+    color: white;
+    width: 285px;
+    margin-bottom: 50px;
+}
+/* nav layout */
+.size-nav{
+    display: flex;
+    align-items: center;
+    background-color: #f5f5f5;
+    padding: 10px 20px;
+}
+
+.logo-div{
+    background-image: url("/static/images/fit_track_logo5.PNG");
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 86px;
+    height: 75px;
+    margin-right: 10px;
+    margin-top: 18px;
+}
+.name-logo{
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 48px;
+    color: #2C3E50;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    margin-right: 370px;
+}
+.botton-look{
+  color: #2C2C2C;
+  font-family: 'Poppins', sans-serif;
+  font-size: 16px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+.button-lool:hover {
+  background-color: #1F1F1F;
+}
+.button-look:visited {
+  color: #F2F2F2;
+}
+/*calorie page*/
+.calorie-text-main{
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+    font-size: 36px;
+    color: #E53935;
+    margin-top: 30px;
+}
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.inputs{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.input{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 6px;
+    margin-right: 5px;
+}
+.div-input-select{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.calorie-result-container {
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 30px;
+    background: linear-gradient(to right, #f0f4f8, #d9e2ec);
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    font-family: 'Segoe UI', sans-serif;
+    }
+.calorie-name {
+    font-size: 2rem;
+    color: #2a4365;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+.calorie-text {
+    font-size: 1.2rem;
+    color: #334e68;
+}
+.calorie-error-container {
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 15px;
+    background-color: #ffe6e6;
+    border: 1px solid #ff4d4d;
+    border-radius: 8px;
+    text-align: center;
+    font-family: 'Segoe UI', sans-serif;
+    color: #cc0000;
+    font-weight: bold;
+}
+/* exercise page*/
+.exercise-section {
+    max-width: 700px;
+    margin: 60px auto;
+    text-align: center;
+    font-family: 'Segoe UI', sans-serif;
+    padding: 20px;
+    margin-top: 0px;
+}
+.exercise-title {
+    font-size: 2.5rem;
+    color: #2b6cb0; 
+    margin-bottom: 20px;                         /*title page exercise*/
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+.exercise-description {
+    font-size: 1.2rem;
+    color: #4a5568;
+    line-height: 1.6;
+}
+.exercise-department{
+    background-color: rgb(53, 50, 50);
+    display: flex;
+    justify-content: center;
+    align-items:center;
+}
+.exercise-department{
+    margin-top: 30px;
+    margin-bottom: 30px;
+    flex-direction: column;
+    position: relative;
+}
+.exercise-button{
+    color: #F2F2F2;
+    background-color: rgb(53, 50, 50);;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;  
+    margin-right: 25px;
+}
+.exercise-button:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+/*Exercise Department*/
+.div-exercise{     /* Allows manual placement */
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+    display: none;
+}
+.box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-bottom: 60px;
+    
+}
+.exercise-image{
+    height: 130px;
+}
+.exercise-image-title{
+    color: #F2F2F2;
+    font-family: 'Poppins', sans-serif;
+    font-size: 22px;
+    font-weight: 600;
+    margin-top: 10px;
+    width: 200px;
+    text-align: center;
+}
+.exercise-image-text{
+    color: #F2F2F2;
+    font-family: 'Poppins', sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    margin-top: 10px;
+    width: 200px;
+    
+}
+.div-position-left-top{
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    padding: 20px;
+    margin-top: 30px;
+}
+.div-position-right-top{
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    padding: 20px;
+    margin-top: 30px;
+}
+.div-position-left-down{
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    padding: 20px;
+}
+.div-position-right-down{
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    padding: 20px;
+}
+/* plan page*/
+.plan-container {
+    text-align: center;
+    padding: 40px;
+    border-radius: 12px;
+    font-family: 'Segoe UI', sans-serif;
+}
+.plan-title {
+    font-size: 32px;
+    font-weight: 700;
+    color: #2c3e50;
+    margin-bottom: 20px;
+    margin-top: 0px;
+}
+.plan-text {
+    font-size: 20px;
+    color: #e74c3c;
+    font-weight: 500;
+}
+.recommended {
+    margin-top: 10px;
+    margin-bottom: 5px;
+    font-size: 18px;
+    color: #34495e;
+    font-weight: 500;
+}

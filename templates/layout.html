@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+
+<html lang="en">
+    <head>
+        <link rel="stylesheet" href="static/style.css">
+        <link rel="stylesheet" href="static/style2.css">
+        <link href="https://fonts.googleapis.com/css2?family=Roboto&amp;display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&amp;display=swap" rel="stylesheet">
+        <link rel="icon" href="{{ url_for('static', filename='images/fit_track_logo6.png') }}" type="image/png" sizes="64x64">
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>
+            {% block title %}{% endblock %}
+        </title>
+    </head>
+    <body>
+        <nav class="size-nav">
+            <div class="logo-div"> </div>
+            <div>
+                <p class="name-logo">FIT TRACK</p>
+            </div>
+            <div class="main-buttons">
+                <a href="/" class="botton-look">Home</a>
+                <a href="/plan" class="botton-look"> plan for you</a>
+                <a href="/calorie" class="botton-look" >calorie</a>
+                <a href="/exercise"class="botton-look"  >exercise</a>
+            </div>
+        </nav>
+        <main class="layout-main">
+            {% block main %}{% endblock %}
+        </main>
+        <footer>
+
+        </footer>
+
+</body>
+
+</html>

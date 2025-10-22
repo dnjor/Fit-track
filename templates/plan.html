@@ -1,0 +1,59 @@
+{% extends "layout.html" %}
+
+{% block title %}
+  Plan
+{% endblock %}
+
+{% block main %}
+    <div class="container">
+        <form action="/plan" method="post">
+            <div class="plan-container">
+                {%if name %}
+                    <h1 class="plan-title">The best plan for {{ name }}</h1>
+                {% endif %}
+                {%if tdee %}
+                    <p class="recommended">Based on your daily calorie needs of {{ tdee|round }} calories, here is a recommended plan for you:</p>
+                {% endif %}
+                {% if  category == "overweight"%}
+                    <p class="recommended">our recommended to Lose weight</p>
+                {% elif category == "normal"%}
+                    <p class="recommended">our recommended to Maintain health, if you want to gain muscle, or Lose weight, check cards plan</p>
+                {% elif category == "underweight"%}
+                    <p class="recommended">our recommended to Build muscle</p>
+                {% endif %}
+                {% if category %}
+                    <p class="plan-text">Your category is {{ category }} </p>
+                {% endif %}
+            </div>
+
+            <div class="cards">
+                <div class="card">
+                    <img src="static/images/exercise_images/body_look(2).jpeg" alt="Muscle Building" class="card-image">
+                    <div class="card__content">
+                        <p class="card__title">Build muscle</p>
+                        <p class="card__description">To support muscle growth, aim to increase your daily calorie intake by around 250-500 calories. Focus on consuming sufficient protein to aid muscle repair and growth, and engage in regular strength training exercises.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <img src="static/images/exercise_images/body_look(1).jpeg" alt="Maintain Health" class="card-image">
+                    <div class="card__content">
+                        <p class="card__title">Maintain health</p>
+                        <p class="card__description">To maintain your current weight and support overall health, aim to consume a balanced diet that meets your daily calorie needs. Incorporate a mix of cardiovascular exercise, strength training, and flexibility exercises into your routine.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="static/images/exercise_images/body_look(3).jpeg" alt="Body Look" class="card-image">
+                    <div class="card__content">
+                        <p class="card__title">Lose weight</p>
+                        <p class="card__description">To support healthy weight loss, aim to reduce your daily intake by around 500 calories. Combine this with regular exercise  to build strength and improve fitness. Make sure to eat enough protein to support muscle maintenance and recovery.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </form>
+    </div>
+{% endblock %}
