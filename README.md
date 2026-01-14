@@ -1,70 +1,95 @@
-#fit track
-### url<https://youtu.be/B2Y0kSyMTpk?si=MgHg1CiBFw1yO0oz>
-### Description 
-Project Overview
+# FitTrack 🏋️‍♂️
 
-FitTrack is a simple and practical web-based fitness and nutrition tracker designed to help users calculate their daily calorie needs and understand what actions they should take next. Instead of just showing numbers, the website explains why those calories matter and how to make healthy decisions based on them.
+FitTrack is a Flask-based web application that helps users calculate their daily calorie needs
+and provides clear, actionable fitness guidance instead of just displaying numbers.
 
-The goal of FitTrack is to guide users toward better fitness habits by combining an easy calorie calculator with clear exercise routines. I created this project because I used to struggle with being overweight and wished there was someone or something to help me or advise me on what to do. Building this project allowed me to share that support with others while practicing what I learned in CS50x.
+The project focuses on **guiding users step by step** toward healthier decisions by explaining
+*why* certain calorie targets and workout plans matter.
 
-Features
+🎥 **Demo Video:**  
+https://youtu.be/B2Y0kSyMTpk
 
-Calorie Page (calories.html): Users can enter their information (age, weight, height, and activity level). The website then calculates how many calories they should eat per day. It also provides an explanation — not just a plan — helping users understand why they should make certain lifestyle changes.
+---
 
-Plan Page (plan.html): This page cannot be accessed directly; it only becomes available after completing the calorie calculation. This design ensures that users understand their results before viewing the recommended actions.
+## Features
 
-Exercises Page (exercises.html): Offers simple workout plans that can be done at home using only dumbbells. The workouts are divided into:
+- 🧮 **Calorie Calculator**  
+  Calculates daily calorie needs based on age, weight, height, and activity level.
 
-Pull Day (back and biceps)
+- 📘 **Guided Plan Page**  
+  Explains calorie results before showing recommended actions, helping users understand
+  *why* they should follow a specific plan.
 
-Push Day (chest, shoulders, triceps)
+- 🔒 **Controlled User Flow**  
+  The Plan page is inaccessible until the calorie calculation is completed, ensuring
+  a logical step-by-step experience.
 
-Leg Day (lower body)
+- 💪 **Home Workout Plans**  
+  Simple Push / Pull / Legs routines designed for home workouts using dumbbells only.
 
-Home Page (home.html): Acts as the landing page with a clean layout inspired by the final lab exercise from Week 9 of CS50x.
+---
 
-Files and Structure
+## Tech Stack
 
-app.py – The main Python (Flask) file that handles routes, connects pages, and manages user input.
+- **Backend:** Python, Flask
+- **Frontend:** HTML, CSS, JavaScript
+- **Templating:** Jinja2
+- **Styling:** Custom CSS + adapted external styles
 
-templates/ – Contains all HTML files: home.html, calories.html, plan.html, and exercises.html.
+---
 
-layout.html – A layout template inspired by the “Finance” project in Week 9, which helped me organize the structure and reuse page elements.
+## Project Structure
 
-static/ – Includes the website’s styles and optional assets.
+fittrack/
+│
+├── app.py                 # Main Flask application and routes
+│
+├── templates/              # HTML templates
+│   ├── layout.html         # Base layout (inspired by CS50 Finance)
+│   ├── home.html           # Landing page
+│   ├── calories.html       # Calorie calculator page
+│   ├── plan.html           # Results and guidance page
+│   └── exercises.html      # Workout plans page
+│
+├── static/                 # Static files
+│   ├── style.css           # Custom CSS styles
+│   └── style2.css          # Adapted UI/button styles
+│
+└── README.md               # Project documentation
 
-style.css – A custom CSS file I created for most of the design and layout.
+---
 
-style2.css – Some parts of this file, like certain button styles, were adapted from online examples and modified for my use.
+## Design Decisions
 
-JavaScript – Instead of using a separate file, I added my JavaScript code directly inside the HTML files to make testing and editing simpler.
+- Flask was chosen for its simplicity and flexibility for small-to-medium web applications.
+- Calculations are handled on the client side to keep the app lightweight and fast.
+- The Plan page is locked until the calorie calculation is completed to prevent users
+  from skipping important steps.
+- JavaScript is embedded directly in HTML files for faster testing and iteration.
 
-Design Choices
+---
 
-I wanted FitTrack to be simple, clean, and easy to understand. I used Flask for the backend because it’s lightweight and flexible. I chose to keep all calculations on the client side to make the site fast and accessible without a database.
+## Challenges & Lessons Learned
 
-For the front end, I wrote most of the CSS myself but also used some parts (style2.css) from online resources to help with buttons and formatting. I decided to keep JavaScript inside the HTML instead of a separate file because my scripts were short and directly related to the page content.
+- Improved my understanding of CSS layout, positioning, and responsiveness.
+- Gained hands-on experience connecting Flask routes and passing data between pages.
+- Learned how user experience decisions can guide behavior, not just display information.
 
-The “Plan” page being locked until after a calorie calculation was an intentional choice — it encourages users to go step by step instead of skipping ahead.
+---
 
-Challenges and Lessons Learned
+## Future Improvements
 
-The biggest challenge I faced was with CSS — especially positioning and responsive design. I spent a lot of time learning how to use div containers and how to make elements align correctly on the screen. I also learned how to create a div inside another div and how the structure affects the page layout.
+- User authentication and saved fitness plans
+- Meal suggestions and nutrition tracking
+- Mobile responsiveness
+- Visual charts and progress tracking
 
-I faced smaller issues with the backend when connecting Flask routes, but those problems helped me understand how Flask passes data between pages.
+---
 
-Through this project, I learned a lot about Python, HTML, CSS, and JavaScript. I became more confident writing front-end code and designing pages that both look good and make sense.
+## Personal Note
 
-Future Improvements
+I built FitTrack as my final project for CS50x.
+Without access to college, this project represents my journey into programming,
+problem-solving, and building tools that help real people.
 
-Add user login and saved plans.
-
-Add meal suggestions and progress tracking.
-
-Improve the layout and make it mobile responsive.
-
-Include animations or graphs for better visual feedback.
-
-Acknowledgments
-
-I want to thank the CS50x team for creating such a wonderful course. I can’t afford to go to college, but through CS50x I found the opportunity to learn computer science and build something meaningful. Working on FitTrack made me realize how much I enjoy programming, design, and helping others improve their health. Thank you, CS50 — you truly changed my life. This is CS50!
+This is CS50.
